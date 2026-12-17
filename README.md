@@ -1,7 +1,7 @@
 # Sumas Prairie 2021: Mapping and Forecasting the November 2021 British Columbia Floods
 
 Satellite flood mapping (computer vision) and machine-learning river forecasting for the November 2021
-atmospheric-river floods in southern BC. A small demo project built in one session; every number below is
+atmospheric-river floods in southern BC. A small demo project every number below is
 produced by the scripts in this repository (see `reports/results.md`).
 
 **The event.** On 14-15 Nov 2021 an atmospheric river (a long band of very moist air from the Pacific) dropped
